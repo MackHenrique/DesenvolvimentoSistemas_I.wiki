@@ -5,3 +5,5 @@ TG2 - [TG2.pdf](https://github.com/MackHenrique/MackProjects/files/8491063/TG2.p
 TG3 - [TG3.pdf](https://github.com/MackHenrique/MackProjects/files/8491074/TG3.pdf)
 
 TG3 - Especificação Caso de uso - [Especificação Caso de Uso.pdf](https://github.com/MackHenrique/MackProjects/files/8491066/Especificacao.Caso.de.Uso.pdf)
+
+TG4 - 
