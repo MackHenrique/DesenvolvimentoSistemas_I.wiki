@@ -8,7 +8,7 @@ TG3 - Especificação Caso de uso - [Especificação Caso de Uso.pdf](https://gi
 
 TG4 - [TG4.pdf](https://github.com/MackHenrique/MackProjects/files/8834610/TG4.pdf)
 
-TG5 - 
+TG5 - [TG5.pdf](https://github.com/MackHenrique/MackProjects/files/8835201/TG5.pdf)
 
 TG6 - 
  
